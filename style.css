@@ -1,0 +1,1375 @@
+*,*::after,::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('fonts/Inter-V4-@WhatFreeFont/web/Inter-Medium.woff2') format('woff2'),
+
+}
+
+@font-face {
+    font-family: 'inter-regular';
+    src: url('fonts/Inter-V4-@WhatFreeFont/web/Inter-Regular.woff2') format("woff2");
+}
+
+@font-face {
+  font-family: 'plus';
+  src: url('fonts/Plus_Jakarta_Sans/static/PlusJakartaSans-Regular.ttf') format('ttf'),
+
+}
+
+
+h1{
+    font-size: 32px;
+}
+
+h2{
+    font-size: 32px;
+    font-weight: 500;
+}
+h3{
+    font-family: "inter";
+    font-weight: 600;
+    font-size: 24px;
+}
+body{
+    font-family: "inter";
+}
+p{
+    font-family: "inter-regular";
+    color: #737373;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+}
+
+button{
+    outline: none;
+    cursor: pointer;
+}
+
+.discover-btn{
+    font-family: "inter";
+    border-radius: 200px;
+    font-size: 14px !important;
+    font-weight: 500;
+    letter-spacing: 0px;
+    padding: 16px 24px;
+}
+
+section{
+    padding: 40px 16px;
+    display: flex;
+    flex-wrap: wrap;
+}
+#section5{
+    padding: 0;
+}
+
+.whiteBtn{
+    border: 1px  rgb(249, 119, 13) solid;
+    background-color: white;
+    color:rgb(249, 119, 13);
+}
+
+.orangeBtn{
+    border: 1px  solid white;
+    background-color: rgb(249, 119, 13);
+    color: white;
+}
+/*======================header===========================>*/
+header{
+    height: 72px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 20px 15px;
+    font-family: "inter";
+    box-shadow:0 0 0 1px rgb(229, 229, 229);
+}
+
+#Logo{
+    width: 145px;
+    height: 32px;
+}
+
+header svg {
+    cursor: pointer;
+}
+.nav-toggler{
+    width: 24px;
+    height: 24px;
+    margin-left: auto;
+}
+
+header nav{
+    width: 100%;
+    display: none;
+}
+
+
+header nav ul{
+    text-align: right;
+    margin-top: 5px;
+    padding: 10px 16px;
+}
+
+header nav ul li{
+    padding-top: 10px;
+    cursor: pointer;
+}
+
+header nav ul .navBtn{
+    width: fit-content;
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    gap: 2px;
+    justify-content: flex-end;
+    padding: 10px 0;
+}
+
+header nav ul li a{
+    color: #737373;
+}
+
+
+.login-btn{
+    border-radius: 200px;
+    padding:12px 16px;
+    margin-left: auto;
+    font-size: 14px;
+}
+
+.register-btn{
+    border-radius: 200px;
+    padding: 12px 16px;
+    margin-left: auto;
+    font-size: 14px;
+}
+
+
+/*======================section1===========================>*/
+
+#section1{
+    align-items: center;
+}
+
+#section1 .Lchild{
+    margin-top: 20px;
+}
+
+
+#section1 :first-child span{
+    padding: 12px 16px;
+    font-size: 12px;
+    line-height: 19.2px;
+    letter-spacing: -0.6px;
+    border: 1px solid rgb(229, 229, 229);
+    border-radius: 9999px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+#section1 :first-child span img{
+    margin-top: 0;
+    height: 16px;
+    width: 16px;
+}
+
+#section1 :first-child h1{
+    padding: 15px;
+}
+
+
+
+#section1 .Rchild{
+    width: 100%;
+    margin:50px 15px;  
+}
+
+#section1 .Rchild img{
+    width: 100%;
+}
+
+#section1 :nth-child(1) div{
+        display: flex;
+        align-items: center;
+}
+
+#section1 :nth-child(1)  .avatars-pic{
+        display: flex;
+        align-items: center;
+        padding:0px 30px;
+        margin-top: 7px;
+        padding-right: 5px;
+}
+
+#section1 :nth-child(1) div .avatars-pic .avatar{
+        height: 36px;
+        width: 36px;
+        margin-left: -15px;
+        margin-top: 0;
+}
+
+#section1 div p{
+    padding:  20px 15px;
+}
+
+.sec1-btns{
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    gap: 15px;
+}
+
+.sec1-btns :first-child{
+    border-radius: 200px;
+    padding: 10px 24px;
+}
+.sec1-btns :last-child{
+    background: #fff;
+    color: #646464;
+    border: 1px solid #646464;
+    border-radius: 200px;
+    padding: 10px 24px;
+}
+
+#section1 :nth-child(1) :nth-child(6){
+    padding:35px  15px;
+    color: #646464;
+    font-weight: 600;
+}
+#section1 .sec1-logoes{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+#section1 .sec1-logoes img{
+    height: 28px;
+    width: 141px;
+    margin: 10px 20px 20px 0;
+}
+#section1 .sec1-logoes .logo1{
+    width: 141px;
+}
+#section1 .sec1-logoes .logo2 ,.logo4{
+    width: 116px;
+}
+#section1 .sec1-logoes .logo3{
+    width: 115px;
+}
+/*==========================================================*/
+
+
+/*======================section2===========================>*/
+
+#section2{
+    gap:40px;
+}
+
+#section2 h2{
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.sec2-top{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.sec2-Rchild{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+#section2 .OrangeBox{
+    width: 100%;
+    padding: 28px;
+    background-color:#FC883E;
+    background-image: url("images/background.png");
+    border-radius: 20px;
+    display: flex; 
+    flex-wrap: wrap;
+    justify-items: center;
+}
+
+.line{
+    border-right: 1px solid #fff;
+    height: 64px;
+}
+.midLine {
+    display: none;
+}
+#section2 .OrangeBox-txt{
+    color: #fff;
+    padding: 0;
+    width: calc(50% - 12px);
+}
+
+
+#section2 .OrangeBox-txt p{
+    font-size: 12px;
+    color: rgba(250, 250, 250, 1);
+    padding: 0;
+}
+.OrangeBox-txt span{
+    font-size: 36px;
+}
+#section2 .OrangeBox-content{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+/*==========================================================*/
+
+
+
+/*======================section3===========================>*/
+#section3{
+    gap: 64px;
+}
+
+.sec3-Lchild{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px;
+}
+
+.sec3-discription{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.sec3-statistics{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: space-between;
+}
+
+
+.sec3-statistics div{
+    width: calc(50% - 40px)!important;
+
+}
+
+.sec3-statistics span{
+    font-size: 36px;
+}
+
+.sec3-statistics p{
+    margin:0;
+    padding-top: 24px;
+}
+
+.sec3-Rchild{
+    width: 100%;
+    height: 350px;
+    border-radius: 24px;
+    background-image: url("images/sec3-img.png");
+    background-size: cover;
+}
+
+
+/*==========================================================*/
+
+
+
+
+/*======================section4===========================>*/
+
+
+
+.sec4-top{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+.sec4-top p{
+    padding-top: 0;
+}
+
+.sec4-bottom{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 16px;
+}
+
+.sec4-bottom-content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 37px;
+    border:0.5px solid rgba(147, 156, 155, 0.25);
+    border-radius: 24px;
+    width: 100%;
+    padding: 24px;
+    cursor: pointer;
+}
+
+.sec4-bottom-content:hover{
+    background-color: #FC883E;
+    color: #fff;
+}
+.sec4-bottom-content:hover p{
+    color: #fff;
+}
+
+.sec4-bottom-content:hover .sec4-icon{
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: rgba(255, 255, 255, 0.15);
+}
+
+.sec4-bottom-content:hover .sec4-icon svg path{
+    fill:#fff;
+}
+.sec4-icon{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(147, 156, 155, 0.15);
+    border-radius: 12px;
+    width:56px;
+    height: 56px;
+    padding: 6px;
+    
+}
+
+.sec4-bottom-content p{
+    margin-top: 10px;
+    padding: 12px 0 12px 0;
+}
+
+/*==========================================================*/
+
+
+
+
+/*======================section5===========================>*/
+
+.sec5-top , .sec5-bottom{
+    padding: 40px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.sec5-pic{
+    width: 100%;
+    height: 350px;
+    background-size: cover;
+    background-position: center;
+    border: 1px solid linear-gradient(rgba(24, 24, 24, 0.5),rgba(24, 24, 24, 1),rgba(24, 24, 24, 0.5));
+    border-radius: 24px;
+}
+#section5 .dicsription{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 100%;
+
+}
+#section5 span{
+    font-family: "inter-regular";
+    font-weight:600;
+    font-size: 16px;
+    letter-spacing:3px;
+    color: rgba(252, 136, 62, 1);
+}
+
+#section5 button{
+    border-radius: 100px;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 16px 32px;
+
+}
+
+#section5 h2{
+    letter-spacing: -1px;
+    margin: 0px;
+}
+#section5 p{
+    padding: 0;
+}
+/*==========================================================*/
+
+
+/*======================section6===========================>*/
+
+#section6{
+    background: #FC883E;
+    padding: 40px 16px;
+    text-align: center;
+    justify-content: center;
+    gap: 48px;
+}
+#section6 p{
+    color: #fff;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 400;
+    padding: 0;
+    letter-spacing: -0.1px;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+}
+.profile img{
+    width: 56px;
+    height: 56px;
+}
+
+.profile div :first-child{
+    font-size: 18px !important;
+    font-weight: 600 !important;
+    line-height: 25.2px !important;
+    padding: 0 !important;
+    margin: 0;
+}
+.profile div :last-child{
+    font-size: 14px !important;
+    font-weight: 400 !important;
+    line-height: 22.4px !important;
+    padding: 0 !important;
+    margin: 0;
+}
+/*==========================================================*/
+
+
+
+/*======================section7===========================>*/
+
+.section7{
+    padding: 40px 16px;
+    display: flex;
+    gap: 40px;
+}
+
+#sec7top ,#sec7top div{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+
+#sec7bottom{
+    display: flex;
+    width: 100%;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    
+}
+.testimonial-card{
+    min-width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    justify-content: center;
+    text-align: center;
+    padding: 18px 18px 36px;
+    border-radius: 20px;
+    background-color: rgba(250, 250, 250, 1);
+}
+
+#section7 h4{
+    font-family: "inter-regular";
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 24px;
+    margin-bottom: 8px;
+}
+
+#section7 h5{
+    font-family: "inter";
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22.4px;
+    margin-bottom: 16px;
+    color: rgba(163, 163, 163, 1);
+}
+#section7 .comment{
+    font-family: "inter";
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22.4px;
+    color: rgba(115, 115, 115, 1);
+}
+
+/*==========================================================*/
+
+
+
+
+/*======================section8===========================>*/
+
+#section8 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    padding: 40px 16px;
+}
+
+.questionBox{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.frequent-ask-box{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    padding: 18px;
+    border: 1px solid rgba(229, 229, 229, 1);
+    border-radius: 24px;
+}
+
+.frequent-ask{
+    width: 100%;
+    display: flex; 
+    align-items: center;
+    justify-content: space-between;
+}
+.frequent-ask svg{
+    cursor: pointer;
+}
+/*==========================================================*/
+
+
+
+
+/*======================section9===========================>*/
+
+
+#section9{
+    padding: 40px 16px;
+}
+
+#section9 div{
+    padding: 40px 24px;
+    width: 100%;
+    background-color: rgba(252, 136, 62,1);
+    border-radius: 32px;
+    justify-content: center;
+    text-align: center;
+    gap: 64px;
+    color: #fff; 
+    position: relative;
+    overflow: hidden;
+}
+#section9 .parent{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.parent div{
+    padding: 0 !important;
+}
+#section9 #sec9Bg{
+    content: "";
+    mix-blend-mode: multiply;
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("images/Frame.png");
+}
+
+
+#section9 div span{
+    font-family: "inter-regular";
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 32px;
+}
+#section9 div p{
+    font-family: "inter-regular";
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 16px;
+    color: #fff;
+}
+
+#section9 button{
+    position: relative;
+    z-index: 100;
+}
+#pointer{
+    display: none;
+}
+/*==========================================================*/
+
+
+
+/*======================footer=============================>*/
+
+footer{
+    padding: 40px 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 64px;
+}
+
+.footer-left{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+.footer-right{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
+
+footer .company{
+    width: 90px;
+    padding-bottom: 16px;
+
+}
+footer .help{
+    width: 200x;
+}
+
+.company p , .help p{
+    padding:12px 0px 0px 0px;
+}
+
+footer h6{
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 22.4px;
+}
+
+
+.commionication-ways p{
+    display: flex;
+    font-size: 12px;
+    line-height: 24px;
+    gap: 12px;
+    padding: 6px 0px;
+    align-items: center;
+}
+
+.subscribe{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: space-between;
+    height: fit-content;
+}
+
+.subscribe h6 , .inp{
+    width: 100%;
+}
+
+.subscribe input{
+    padding: 12px;
+    font-size: 14px;
+    border: 0.5px solid rgba(115, 115, 115, 1);
+    border-radius: 16px;
+    outline: none;
+}
+
+.subscribe button{
+    border-radius: 100px;
+    padding: 10px 24px;
+    font-size: 14px;
+    line-height: 24px;
+}
+
+.social-media {
+    display: flex;
+    gap: 16px;
+}
+
+.social-media div{
+    padding: 10px;
+    border: 1px solid rgba(229, 229, 229, 1);
+    border-radius: 36px;
+    height: fit-content;
+}
+
+.social-media svg{
+    width: 20px;
+    height: 20px;
+}
+
+.foot-end{
+    box-shadow:0 -1px 0 0 rgb(229, 229, 229) ;
+    text-align: center;
+    width: 100%;
+    
+}
+
+.foot-end p{
+    padding-bottom: 0px;
+    margin-bottom: 0;
+}
+
+/*==========================================================*/
+
+
+
+
+/*======================Responsive=========================>*/
+
+
+@media screen and (min-width: 1024px) {
+
+    h1{
+        font-size: 4.44444vw !important;
+        font-weight: 500 !important;
+        line-height: 4.88889vw !important;
+    }
+    h2{
+        font-size: 48px !important;
+        line-height: 56px !important;
+    }
+    p{
+        font-size: 18px;
+        line-height: 26.8px;
+    }
+    section{
+        padding: 80px 64px !important;
+    }
+    header{
+        height: 104px;
+        padding: 0 64px;
+        box-shadow:0 0 0 1px rgb(229, 229, 229);
+        display: flex;
+        gap: 50px;
+        align-items: center;
+    }
+
+    .nav-toggler{
+        display: none;
+    }
+    header nav{
+        width: auto;
+        display: flex;
+        flex-grow: 1;
+        align-items: center;
+    }
+
+    header nav ul{
+        width: 100%;
+        margin-top: 0;
+        direction: rtl;
+        display: flex;
+        align-items: center;
+        gap: calc((100% - 500px)/2);
+    }
+
+    header nav ul li{
+    padding-top: 10px;
+    } 
+    header nav ul .navItems{
+        display: flex;
+        gap: 20px;
+    }
+
+    header nav ul .navBtn{
+        width:145px;
+        flex-direction: row;
+        
+
+    }
+    /*=============section1==========>*/
+    #section1{
+        align-items: center;
+        padding: 40px 64px 80px;
+    }
+
+    #section1 .Lchild{
+        width: calc(50% - 55px);
+        margin: 0 20px 15px 35px;
+    }
+
+    #section1 .Rchild{
+        width: calc(50% - 40px);
+    }
+    #section1 .Lchild span{
+        font-size: 14px;
+        line-height: 22.4px;
+    }
+
+    .avatars-txt p{
+        font-size: 16px;
+    }
+
+    .sec1-btns{
+        padding: 0;
+    }
+    .sec1-btns :first-child , .sec1-btns :last-child{
+        padding: 16px 24px;
+        font-size: 16px;
+    }
+    .sec1-logoes{
+        padding: 0;
+    }
+    #section1 .sec1-logoes img{
+        margin-right: 10px;
+    }
+    
+    .sec1-L-1{
+        margin-top: 0;
+    }
+
+    /*=============section2==========>*/
+
+    .sec2-top{
+        display: flex;
+        justify-content: space-between;
+        
+    }
+    #sedtion2 h2{
+        margin: 0 !important;
+    }
+    .sec2-Lchild{
+        margin: 0 !important;
+    }
+    .sec2-Lchild , .sec2-Rchild{
+        width: calc(50% - 15px)  ;
+    }
+    
+    .sec2-Rchild button{
+        width: 190px;
+        height: 58px;
+    }
+    #section2 .OrangeBox-content{
+        justify-content: space-around;
+    }
+
+    .OrangeBox-txt{
+        width: calc(25% - 40px) !important;
+        text-align: center;
+    }
+
+    .OrangeBox-txt span{
+        font-size: 72px;
+    }
+
+    .OrangeBox-txt p{
+        font-size: 20px;
+    }
+
+    .midLine {
+        display: block;
+    }
+    /*=============section3==========>*/
+    #section3{
+        display: flex;
+        align-items: stretch;
+        justify-content: space-between;
+    }
+    .sec3-Lchild{
+        width: calc(50% - 32px);
+    }
+
+    .sec3-statistics span{
+        font-size: 54px !important;
+        font-weight: 600!important;
+    }
+    .sec3-Rchild{
+        width: calc(50% - 32px );
+        background-position-x: center;
+        height: auto;
+    } 
+
+    /*=============section4==========>*/
+    
+    #section4{
+        justify-content: center;
+        align-items: stretch;
+    }
+
+    .sec4-top{
+        width: 45%;
+        gap: 24px;
+
+    }
+    .sec4-top p{
+        padding-top: 24px;
+    }
+    .sec4-bottom{
+        gap: 20px !important;
+        justify-content: space-between;
+    }
+    .sec4-bottom-content{
+        width:calc(25% - 20px) ;
+        height: 100%;
+    }
+
+    /*=============section5==========>*/
+    
+    .sec5-top , .sec5-bottom{
+        flex-wrap: nowrap;
+        gap: 64px;
+        justify-content: space-evenly;
+        padding: 80px  64px;
+    }
+
+    .sec5-bottom{
+        flex-direction: row-reverse;
+    }
+
+    .dicsription{
+        width: calc(50% - 112px);
+        
+    }
+    
+    .dicsription h2{
+        margin: 0 15px;
+    }
+
+    .sec5-pic{
+        height: auto;
+    }
+
+    .dicsription {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 32px;
+        justify-content: space-between;
+    }
+
+    /*=============section6==========>*/
+    #section6{
+        padding: 80px 240px;
+    }
+
+    #section6 p{
+        font-size: 40px;
+        font-weight: 400;
+        line-height: 54px;
+        padding: 0 100px;
+    }
+
+    .profile div :first-child{
+        font-size: 20px !important;
+        font-weight: 600 !important;
+        padding: 0px 15px;
+        line-height:28px !important;
+    }
+    .profile div :last-child{
+        font-size: 16px !important;
+        font-weight: 400 !important;
+        padding: 0 15px;
+        line-height:25.6px !important;
+    }
+
+    
+
+    /*=============section7==========>*/
+    #section7{
+        gap: 40px;
+    }
+    #sec7top{
+        display: flex;
+        flex-wrap: nowrap;
+        gap: 64px;
+    }
+
+    #sec7top h2 , #sec7top div{
+        width: calc(50% - 32px);
+    }
+    #sec7top div{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        gap: 40px;
+    }
+    #sec7top div p{
+        font-size: 16px !important;
+        line-height: 24px !important;
+    }
+
+    #sec7bottom{
+        gap: 20px;
+    }
+    .testimonial-card{
+        min-width: calc(25% - 20px);
+    }
+    /*=============section8==========>*/
+    #section8{
+        gap: 64px;
+    }
+    .frequent-ask-box{
+        padding: 24px;
+    }
+
+    /*=============section9==========>*/
+    #section9 div{
+        display: flex;
+        flex-wrap: wrap;
+        padding: 60px 40px;
+        gap: 30px;
+    }
+    #section9 div span{
+        font-size: 48px;
+        line-height: 56px !important;
+    }
+    #section9 div p{
+        font-size: 16px;
+        line-height: 24px;
+        width: 70%;
+    }
+    #section9 div button{
+        font-size: 18px !important;
+        line-height: 26px !important;
+        padding: 16px 32px;
+    }
+    #pointer{
+        display: inline;
+        position: absolute;
+        bottom: -70px;
+        left: calc(50% + 40px);
+        margin: 100px;
+    }
+    /*=============footer==========>*/
+
+    footer{
+        padding: 48px 80px 32px;
+    }
+    .footer-top{
+        display: flex;
+        gap: 64px;
+    }
+    .footer-left img{
+        width: 224px;
+        height: 46px;
+    }
+    .footer-left{
+        width: 30%;
+    }
+    .footer-right{
+        justify-content: flex-end;
+        width: 30%;
+    }
+    .subscribe{
+        width: 30%;
+    }
+
+    .subscribe button{
+        font-size: 16px;
+    }
+
+    .subscribe input{
+        width: calc(100% - 152px);  
+        font-size: 16px;    
+    }
+    .foot-end p{
+        padding-top: 40px;
+        font-size: 16px;
+    }
+}
+
+
+@media screen  and (min-width: 768px) and (max-width:1023px){
+
+
+    h1{
+        font-size: 48px;
+        font-weight: 500;
+        line-height: 52.8px;
+        letter-spacing: -0.5px;
+    }
+
+    h2{
+        font-size: 36px;
+        line-height: 56px;
+    }
+
+    p{
+        font-size: 14px;
+        line-height: 24px;
+    }
+
+    section{
+        padding: 40px !important;
+    }
+    /*=============section1==========>*/
+    #section1{
+        padding: 40px ;
+    }
+
+
+    /*=============section2==========>*/
+    #section2 .OrangeBox{
+        padding: 40px !important;
+        justify-content: space-between;
+        gap: 40px !important;
+    }
+    .OrangeBox-txt{
+        width: 230px;
+        text-align: center;
+        gap: 8px;
+    }
+    .OrangeBox-txt span{
+        font-size: 48px;
+    }
+
+    .OrangeBox-txt p{
+        font-size: 16px !important;
+        line-height: 28px;
+    }
+    
+    
+    /*=============section3==========>*/
+    #section3{
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        margin: 32px;
+    }
+    
+    .sec3-statistics span{
+        font-size: 64px !important;
+        font-weight: 600!important;
+    }
+    .sec3-Rchild{
+        height: 500px;
+        background-position-x: center;
+    }
+
+
+    /*=============section4==========>*/
+    .sec4-bottom-content{
+        width:calc(50% - 40px) ;
+    }
+    
+    /*=============section5==========>*/
+    .sec5-bottom , .sec5-top{
+        padding: 40px;
+    }
+    #section5 .dicsription{
+        gap: 40px;
+
+    }
+    .sec5-pic{
+        height: 500px;
+    }
+    /*=============section6==========>*/
+    #section6 p{
+        color: #fff;
+        font-size: 32px;
+        line-height: 44.8px;
+        padding: 0;
+        letter-spacing: -0.1px;
+    }
+
+    .profile div :first-child{
+        letter-spacing: -1.1px;
+    }
+    .profile div :last-child{
+        letter-spacing: -1.1px;
+    }
+
+    /*=============section7==========>*/
+    #sec7top , #sec7top div{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+    }
+    .testimonial-card{
+        gap: 20px;
+        min-width: calc(45% - 20px);
+    }
+
+
+    /*=============section9==========>*/
+    
+    #section9 button{
+        width: auto;
+        height: auto;
+        font-size: 16px;
+        line-height: 26px;
+        padding: 16px 32px;
+        background-color: rgba(255, 255, 255, 1) ;
+    }
+
+    #section9 div{
+        padding: 40px;
+        gap: 10px;
+    }
+    #section9 div span{
+        font-size: 32px;
+        line-height: 40px;
+    }
+    #section9 div p{
+        font-size: 14px;
+        line-height: 22px;
+    }
+
+
+    /*=============footer==========>*/
+    footer{
+        padding: 40px 40px 24px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 60px;
+    }
+
+    .footer-top{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 40px;
+    }
+    .footer-left{
+        width: calc(50% - 20px);
+    }
+    .footer-right{
+        width: calc(50% - 20px);
+    }
+    .subscribe{
+        width: 100%;
+    }
+
+    .inp{
+        display: flex;
+        justify-content: space-between;
+    }
+    .subscribe input{
+        width: calc(100% - 152px);      
+    }
+    .subscribe button{
+        margin-left: auto;
+        font-size: 16px;
+        border-radius: 100px;
+        padding: 12px 32px;
+    }
+
+    .foot-end p{
+        font-size: 16px;
+    }
+}
+
